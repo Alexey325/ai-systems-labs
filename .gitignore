@@ -20,6 +20,8 @@ env/
 .ipynb_checkpoints/
 
 /materials
+
 /lab2/report/typst
+/lab3/report/typst
 
 PLAN.md
